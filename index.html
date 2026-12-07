@@ -2,34 +2,119 @@
 <html lang="bn">
 <head>
     <meta charset="UTF-8">
-    <title>অর্ডার ফর্ম</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Care - অনলাইন অর্ডার</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #666;
+        }
+        input[type="text"], select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
 </head>
 <body>
-    <form id="orderForm">
-        <input type="text" id="name" placeholder="আপনার নাম" required>
-        <input type="text" id="phone" placeholder="ফোন নম্বর" required>
-        <button type="submit">অর্ডার করুন</button>
-    </form>
 
-    <script>
-        document.getElementById('orderForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const name = document.getElementById('name').value;
-            const phone = document.getElementById('phone').value;
-            const botToken = "9225028075:AAEBaIymU6pxwfV7DBCM_ez50AQCDjDv7EY";
-            const chatId = "YOUR_CHAT_ID"; // আপনার টেলিগ্রাম চ্যাট আইডি দিন
-            const text = `নতুন অর্ডার:%0Aনাম: ${name}%0Aফোন: ${phone}`;
-            
-            fetch(`https://api.telegram.org/bot${botToken}/sendMessage?chat_id=${chatId}&text=${text}`)
-                .then(response => response.json())
-                .then(data => {
-                    if(data.ok) {
-                        alert('অর্ডার সফল হয়েছে!');
-                    } else {
-                        alert('ত্রুটি হয়েছে।');
-                    }
-                });
-        });
-    </script>
+<div class="container">
+    <h2>English Care ভর্তি ফর্ম</h2>
+    <form id="orderForm">
+        <div class="form-group">
+            <label for="name">আপনার নাম</label>
+            <input type="text" id="name" placeholder="নাম লিখুন" required>
+        </div>
+        <div class="form-group">
+            <label for="phone">ফোন নম্বর</label>
+            <input type="text" id="phone" placeholder="ফোন নম্বর লিখুন" required>
+        </div>
+        <div class="form-group">
+            <label for="course">কোর্স নির্বাচন করুন</label>
+            <select id="course">
+                <option value="Spoken English">Spoken English</option>
+                <option value="IELTS Preparation">IELTS Preparation</option>
+                <option value="Basic Grammar">Basic Grammar</option>
+            </select>
+        </div>
+        <button type="submit">সাবমিট করুন</button>
+    </form>
+</div>
+
+<script>
+    document.getElementById('orderForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const name = document.getElementById('name').value;
+        const phone = document.getElementById('phone').value;
+        const course = document.getElementById('course').value;
+        
+        const botToken = "9225028075:AAEBaIymU6pxwfV7DBCM_ez50AQCDjDv7EY";
+        const chatId = "-1002237415481"; // আপনার সঠিক চ্যাট আইডি এখানে বসান
+        
+        const text = `নতুন ভর্তি আবেদন:%0Aনাম: ${name}%0Aফোন: ${phone}%0Aকোর্স: ${course}`;
+        
+        const url = `https://api.telegram.org/bot${botToken}/sendMessage?chat_id=${chatId}&text=${text}`;
+        
+        fetch(url)
+            .then(response => response.json())
+            .then(data => {
+                if(data.ok) {
+                    alert('আপনার আবেদন সফলভাবে গৃহীত হয়েছে!');
+                    document.getElementById('orderForm').reset();
+                } else {
+                    alert('দুঃখিত, পুনরায় চেষ্টা করুন।');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                alert('একটি যান্ত্রিক ত্রুটি হয়েছে।');
+            });
+    });
+</script>
+
 </body>
 </html>
