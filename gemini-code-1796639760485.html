@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>অর্ডার ফর্ম</title>
+</head>
+<body>
+    <form id="orderForm">
+        <input type="text" id="name" placeholder="আপনার নাম" required>
+        <input type="text" id="phone" placeholder="ফোন নম্বর" required>
+        <button type="submit">অর্ডার করুন</button>
+    </form>
+
+    <script>
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const botToken = "9225028075:AAEBaIymU6pxwfV7DBCM_ez50AQCDjDv7EY";
+            const chatId = "YOUR_CHAT_ID"; // আপনার টেলিগ্রাম চ্যাট আইডি দিন
+            const text = `নতুন অর্ডার:%0Aনাম: ${name}%0Aফোন: ${phone}`;
+            
+            fetch(`https://api.telegram.org/bot${botToken}/sendMessage?chat_id=${chatId}&text=${text}`)
+                .then(response => response.json())
+                .then(data => {
+                    if(data.ok) {
+                        alert('অর্ডার সফল হয়েছে!');
+                    } else {
+                        alert('ত্রুটি হয়েছে।');
+                    }
+                });
+        });
+    </script>
+</body>
+</html>
