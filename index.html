@@ -1,750 +1,308 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>T@LHA'S English Vocabulary — স্পোকেন ইংলিশ মাস্টার গাইড (PDF)</title>
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#082b61">
+  <title>T@LHAS English Vocabulary | Order Now</title>
   <style>
-    /* ==========================================================================
-       Theme Variables & Base Reset
-       ========================================================================== */
-    :root {
-      --primary: #0f766e;
-      --primary-dark: #115e59;
-      --accent: #f59e0b;
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #1e293b;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.04);
-      --shadow-hero: 0 10px 25px rgba(15, 118, 110, 0.2);
-      --radius-lg: 18px;
-      --radius-md: 16px;
-      --radius-sm: 12px;
-    }
-
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: "Hind Siliguri", sans-serif;
-    }
-
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
     body {
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .container {
-      max-width: 680px;
-      margin: 0 auto;
-      padding: 20px 16px 50px;
-    }
-
-    /* ==========================================================================
-       Hero Section
-       ========================================================================== */
-    .hero {
-      background: linear-gradient(135deg, #0f766e 0%, #134e4a 100%);
-      color: #ffffff;
-      border-radius: var(--radius-lg);
-      padding: 28px 22px;
-      text-align: center;
-      box-shadow: var(--shadow-hero);
-      margin-bottom: 22px;
-    }
-
-    .badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.16);
-      padding: 4px 14px;
-      border-radius: 999px;
-      font-size: 14px;
-      font-weight: 600;
-      margin-bottom: 12px;
-    }
-
-    .hero h1 {
-      font-size: 26px;
-      line-height: 1.3;
-      margin-bottom: 10px;
-      font-weight: 700;
-    }
-
-    .hero p {
-      font-size: 16px;
-      color: #ccfbf1;
-      margin-bottom: 18px;
-    }
-
-    .price-box {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: #ffffff;
-      color: var(--primary-dark);
-      padding: 8px 20px;
-      border-radius: var(--radius-sm);
-      font-weight: 700;
-      font-size: 20px;
-    }
-
-    .price-box del {
-      color: #94a3b8;
-      font-size: 16px;
-      font-weight: 500;
-    }
-
-    /* ==========================================================================
-       Card & Feature List
-       ========================================================================== */
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 22px;
-      margin-bottom: 20px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .card h2 {
-      font-size: 20px;
-      color: var(--primary-dark);
-      margin-bottom: 14px;
-      border-bottom: 2px solid #f1f5f9;
-      padding-bottom: 8px;
-    }
-
-    .features {
-      list-style: none;
-    }
-
-    .features li {
-      padding: 7px 0;
+      background: #082b61;
+      font-family: Arial, sans-serif;
       display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 16px;
-    }
-
-    .features li span.check {
-      color: var(--primary);
-      font-weight: 700;
-    }
-
-    /* ==========================================================================
-       Payment Instructions
-       ========================================================================== */
-    .payment-methods {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .method-pill {
-      text-align: center;
-      padding: 10px 6px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 15px;
-      border: 1px solid var(--border);
-    }
-
-    .bkash {
-      background: #fdf2f8;
-      color: #be185d;
-      border-color: #fbcfe8;
-    }
-
-    .nagad {
-      background: #fff7ed;
-      color: #c2410c;
-      border-color: #fed7aa;
-    }
-
-    .rocket {
-      background: #faf5ff;
-      color: #7e22ce;
-      border-color: #e9d5ff;
-    }
-
-    .number-box {
-      background: #f0fdfa;
-      border: 1.5px dashed var(--primary);
-      border-radius: var(--radius-sm);
-      padding: 14px;
-      display: flex;
-      justify-content: space-between;
+      flex-direction: column;
       align-items: center;
-      gap: 10px;
-      margin-bottom: 14px;
     }
-
-    .number-label {
-      font-size: 13px;
-      color: var(--primary);
+    .page {
+      width: 100%;
+      max-width: 900px;
+      background: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
     }
-
-    .number-box strong {
-      font-size: 21px;
-      letter-spacing: 0.5px;
-      color: var(--primary-dark);
+    .poster { display: block; width: 100%; height: auto; }
+    .order-wrap {
+      padding: 14px 16px 22px;
+      background: #082b61;
+      text-align: center;
     }
-
-    .copy-btn {
-      background: var(--primary);
-      color: #ffffff;
-      border: none;
-      padding: 8px 14px;
-      border-radius: 8px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: transform 0.12s ease, background 0.2s ease;
-    }
-
-    .copy-btn:hover {
-      background: var(--primary-dark);
-    }
-
-    .copy-btn:active {
-      transform: scale(0.97);
-    }
-
-    .note {
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    /* ==========================================================================
-       Order Form
-       ========================================================================== */
-    .form-group {
-      margin-bottom: 14px;
-    }
-
-    label {
+    .order-btn {
       display: block;
-      font-weight: 600;
-      margin-bottom: 5px;
-      font-size: 15px;
-    }
-
-    input,
-    select {
       width: 100%;
-      padding: 11px 13px;
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      font-size: 15px;
-      outline: none;
-      background: #ffffff;
-      color: var(--text);
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    input:focus,
-    select:focus {
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
-    }
-
-    .submit-btn {
-      width: 100%;
-      background: var(--primary);
-      color: #ffffff;
-      border: none;
-      padding: 14px;
-      border-radius: var(--radius-sm);
-      font-size: 18px;
-      font-weight: 700;
-      cursor: pointer;
-      margin-top: 6px;
-      transition: background 0.2s ease;
-    }
-
-    .submit-btn:hover {
-      background: var(--primary-dark);
-    }
-
-    .submit-btn:disabled {
-      background: #94a3b8;
-      cursor: not-allowed;
-    }
-
-    /* ==========================================================================
-       Status Boxes (Pending / Declined / Approved)
-       ========================================================================== */
-    .status-box {
-      display: none;
-      border-radius: 14px;
-      padding: 20px;
-      text-align: center;
-      margin-top: 16px;
-    }
-
-    #pendingBox {
-      background: #fffbeb;
-      border: 1.5px solid var(--accent);
-    }
-
-    #pendingBox h3 {
-      color: #92400e;
-      font-size: 20px;
-      margin-bottom: 8px;
-    }
-
-    #pendingBox p {
-      color: #b45309;
-      font-size: 15px;
-      margin-bottom: 12px;
-    }
-
-    .order-badge {
-      display: inline-block;
-      background: #fef3c7;
-      color: #78350f;
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-
-    .pending-meta {
-      font-size: 13px;
-      color: #78350f;
-      margin-bottom: 8px;
-    }
-
-    #declinedBox {
-      background: #fef2f2;
-      border: 1.5px solid #ef4444;
-    }
-
-    #declinedBox h3 {
-      color: #991b1b;
-      font-size: 20px;
-      margin-bottom: 8px;
-    }
-
-    #declinedBox p {
-      color: #b91c1c;
-      font-size: 15px;
-      margin-bottom: 14px;
-    }
-
-    .retry-btn {
-      background: #dc2626;
-      color: #ffffff;
-      border: none;
-      padding: 10px 18px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 15px;
-      cursor: pointer;
-    }
-
-    #successBox {
-      background: #ecfdf5;
-      border: 1.5px solid #10b981;
-    }
-
-    #successBox h3 {
-      color: #065f46;
-      font-size: 20px;
-      margin-bottom: 8px;
-    }
-
-    #successBox p {
-      color: #047857;
-      font-size: 15px;
-      margin-bottom: 14px;
-    }
-
-    .download-btn {
-      display: inline-block;
-      background: #059669;
-      color: #ffffff;
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 17px 20px;
+      border: 0;
+      border-radius: 12px;
+      background: #20bd5a;
+      color: #fff;
       text-decoration: none;
-      padding: 12px 22px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 16px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: .3px;
+      box-shadow: 0 5px 0 #11833b;
+      cursor: pointer;
     }
+    .order-btn:active { transform: translateY(2px); box-shadow: 0 3px 0 #11833b; }
 
-    /* ==========================================================================
-       Footer
-       ========================================================================== */
-    footer {
-      text-align: center;
-      font-size: 13px;
-      color: var(--muted);
-      margin-top: 24px;
+    .whatsapp-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 520px;
+      margin: 14px auto 0;
+      padding: 15px 18px;
+      border-radius: 12px;
+      background: #25D366;
+      color: #fff;
+      text-decoration: none;
+      font-size: 17px;
+      line-height: 1.5;
+      font-weight: 800;
+      box-shadow: 0 5px 0 #128C45;
+      cursor: pointer;
     }
+    .whatsapp-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 3px 0 #128C45;
+    }
+    .whatsapp-btn svg { flex: 0 0 27px; width: 27px; height: 27px; }
+    .note { color: #fff; font-size: 13px; margin: 12px 0 0; }
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      padding: 18px;
+      background: rgba(0,0,0,.76);
+      align-items: center;
+      justify-content: center;
+      overflow-y: auto;
+    }
+    .modal.show { display: flex; }
+    .modal-content {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      padding: 25px 20px;
+      border-radius: 15px;
+      background: #fff;
+      box-shadow: 0 12px 40px rgba(0,0,0,.25);
+    }
+    .modal-content h2 { margin: 0 30px 8px; color: #082b61; text-align: center; }
+    .sub { color: #555; text-align: center; font-size: 14px; margin: 0 0 18px; }
+    .close-btn {
+      position: absolute; right: 13px; top: 9px; border: 0;
+      background: transparent; font-size: 28px; cursor: pointer; color: #444;
+    }
+    label { display: block; margin: 13px 0 6px; font-weight: 700; color: #222; }
+    input {
+      width: 100%; padding: 13px; border: 1px solid #cbd2dc;
+      border-radius: 8px; font-size: 16px; outline-color: #1769aa;
+    }
+    .submit-btn {
+      width: 100%; margin-top: 21px; padding: 14px;
+      border: 0; border-radius: 9px; background: #20bd5a;
+      color: white; font-size: 18px; font-weight: 800; cursor: pointer;
+    }
+    .submit-btn:disabled { opacity: .65; cursor: wait; }
+    #status { text-align: center; margin-top: 15px; font-size: 14px; line-height: 1.7; color: #333; }
+    .download-btn {
+      display: inline-block; margin-top: 12px; padding: 13px 22px;
+      border-radius: 8px; background: #20bd5a; color: white;
+      text-decoration: none; font-weight: 800;
+    }
+    .small { color: #666; font-size: 12px; margin-top: 12px; }
   </style>
 </head>
-
 <body>
-  <div class="container">
-    <!-- Hero Section -->
-    <header class="hero">
-      <div class="badge">স্পোকেন ইংলিশ মাস্টার গাইড • ২১ পৃষ্ঠার PDF</div>
-      <h1>T@LHA'S English Vocabulary</h1>
-      <p>দৈনন্দিন জীবনের সবচেয়ে বেশি ব্যবহৃত ৫০০টি অপরিহার্য ইংরেজি শব্দ, বাংলা অর্থ ও বাস্তব কথোপকথনের সহজ উদাহরণসহ সংকলন।</p>
-      <div class="price-box">
-        <span>মূল্য: <span id="displayPrice">৯৯</span> টাকা</span>
-        <del>২৫০ টাকা</del>
-      </div>
-    </header>
+  <main class="page">
+    <!-- poster.jpg ফাইলটি HTML-এর একই ফোল্ডারে রাখবে -->
+    <img class="poster" src="poster.jpg" alt="T@LHAS English Vocabulary Poster">
+    <div class="order-wrap">
+      <button class="order-btn" type="button" onclick="openOrder()">অর্ডার করুন</button>
+      <p class="note">ক্লিক করে এখনই অর্ডার সম্পন্ন করুন।</p>
+      <a class="whatsapp-btn"
+         href="https://wa.me/8801972271518?text=need%20your%20help%20to%20download%20pdf"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="WhatsApp-এ যোগাযোগ করুন">
+        <svg viewBox="0 0 32 32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <path fill="currentColor" d="M16 .0C7.18 0 .01 7.16.01 15.97c0 2.82.74 5.57 2.14 7.99L0 32l8.25-2.16a15.9 15.9 0 0 0 7.74 1.98h.01c8.81 0 15.98-7.17 15.99-15.98A15.87 15.87 0 0 0 16 0Zm0 29.1h-.01a13.2 13.2 0 0 1-6.72-1.84l-.48-.28-4.9 1.28 1.31-4.78-.31-.49a13.1 13.1 0 0 1-2.01-7.02C2.88 8.65 8.68 2.85 16 2.85a13.08 13.08 0 0 1 9.3 3.86 13.05 13.05 0 0 1 3.84 9.3c0 7.32-5.8 13.09-13.14 13.09Zm7.2-9.8c-.4-.2-2.36-1.16-2.73-1.29-.37-.13-.63-.2-.9.2-.26.4-1.03 1.29-1.26 1.55-.23.27-.46.3-.86.1-.4-.2-1.69-.62-3.22-1.98-1.19-1.06-1.99-2.37-2.22-2.77-.23-.4-.02-.62.17-.82.18-.18.4-.46.6-.69.2-.23.27-.4.4-.66.13-.27.07-.5-.03-.7-.1-.2-.9-2.16-1.23-2.96-.32-.77-.65-.67-.9-.68h-.77c-.27 0-.7.1-1.06.5-.37.4-1.4 1.36-1.4 3.32s1.43 3.85 1.63 4.12c.2.27 2.81 4.29 6.82 6.02.95.41 1.69.66 2.27.84.95.3 1.81.26 2.49.16.76-.11 2.36-.96 2.69-1.89.33-.93.33-1.73.23-1.9-.1-.17-.36-.27-.76-.47Z"/>
+        </svg>
+        <span>যেকোনো সমস্যা বা সরাসরি অর্ডার করতে WhatsApp-এ যোগাযোগ করুন</span>
+      </a>
+    </div>
+  </main>
 
-    <!-- Book Features -->
-    <section class="card">
-      <h2>এই PDF গাইডটিতে যা যা থাকছে:</h2>
-      <ul class="features">
-        <li><span class="check">✔</span> দৈনন্দিন কথোপকথনের ৫০০টি বাছাইকৃত গুরুত্বপূর্ণ ইংরেজি শব্দ।</li>
-        <li><span class="check">✔</span> প্রতিটি শব্দের স্পষ্ট বাংলা অর্থ ও সহজ ইংরেজি বাক্যে ব্যবহার।</li>
-        <li><span class="check">✔</span> দৈনন্দিন কাজ ও রুটিনসহ ৯টি বাস্তবভিত্তিক অধ্যায়ে সাজানো।</li>
-        <li><span class="check">✔</span> মোবাইল, ট্যাব বা কম্পিউটারে পড়ার উপযোগী ঝকঝকে ২১ পৃষ্ঠার প্রিন্ট-রেডি PDF।</li>
-      </ul>
-    </section>
-
-    <!-- Step 1: Payment Instructions -->
-    <section class="card">
-      <h2>ধাপ ১: পেমেন্ট সম্পন্ন করুন (Send Money)</h2>
-      <div class="payment-methods">
-        <div class="method-pill bkash">bKash পার্সোনাল</div>
-        <div class="method-pill nagad">Nagad পার্সোনাল</div>
-        <div class="method-pill rocket">Rocket পার্সোনাল</div>
-      </div>
-
-      <div class="number-box">
-        <div>
-          <div class="number-label">পার্সোনাল নম্বর (Send Money):</div>
-          <strong id="payNumber">01972271518</strong>
-        </div>
-        <button type="button" class="copy-btn" onclick="copyNumber()">নম্বর কপি করুন</button>
-      </div>
-
-      <p class="note">* উপরের নম্বরে বিকাশ, নগদ অথবা রকেট থেকে <strong>Send Money</strong> করে নিচের ফর্মটি পূরণ করুন।</p>
-    </section>
-
-    <!-- Step 2: Order Form & Status -->
-    <section class="card">
-      <h2>ধাপ ২: অর্ডার কনফার্ম করুন</h2>
+  <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+    <div class="modal-content">
+      <button class="close-btn" type="button" onclick="closeOrder()" aria-label="বন্ধ করুন">×</button>
+      <h2 id="formTitle">অর্ডার ফর্ম</h2>
+      <p class="sub">T@LHAS English Vocabulary · PDF</p>
 
       <form id="orderForm">
-        <div class="form-group">
-          <label for="buyerName">আপনার নাম *</label>
-          <input type="text" id="buyerName" placeholder="আপনার পূর্ণ নাম লিখুন" required />
-        </div>
+        <label for="customerName">আপনার নাম</label>
+        <input id="customerName" name="name" type="text" maxlength="80"
+               placeholder="আপনার সম্পূর্ণ নাম" autocomplete="name" required>
 
-        <div class="form-group">
-          <label for="buyerPhone">আপনার WhatsApp / মোবাইল নম্বর *</label>
-          <input type="tel" id="buyerPhone" placeholder="01XXXXXXXXX" required />
-        </div>
+        <label for="phone">মোবাইল নাম্বার</label>
+        <input id="phone" name="phone" type="tel" inputmode="numeric"
+               maxlength="14" placeholder="01XXXXXXXXX" autocomplete="tel" required>
 
-        <div class="form-group">
-          <label for="payMethod">কোন মাধ্যমে টাকা পাঠিয়েছেন? *</label>
-          <select id="payMethod" required>
-            <option value="bKash">বিকাশ (bKash)</option>
-            <option value="Nagad">নগদ (Nagad)</option>
-            <option value="Rocket">রকেট (Rocket)</option>
-          </select>
-        </div>
+        <label for="trx">Transaction ID</label>
+        <input id="trx" name="trxId" type="text" maxlength="100"
+               placeholder="আপনার পেমেন্ট Transaction ID" required>
 
-        <div class="form-group">
-          <label for="senderNumber">যে নম্বর থেকে টাকা পাঠিয়েছেন *</label>
-          <input type="tel" id="senderNumber" placeholder="01XXXXXXXXX" required />
-        </div>
-
-        <div class="form-group">
-          <label for="trxId">ট্রানজেকশন আইডি (Transaction ID / TrxID) *</label>
-          <input type="text" id="trxId" placeholder="যেমন: BGH78K9L2P" required />
-        </div>
-
-        <button type="submit" class="submit-btn" id="submitBtn">পেমেন্ট কনফার্ম ও অর্ডার করুন</button>
+        <button class="submit-btn" id="submitBtn" type="submit">অর্ডার সাবমিট করুন</button>
       </form>
 
-      <!-- Pending Status -->
-      <div id="pendingBox" class="status-box">
-        <div class="order-badge">⏳ স্ট্যাটাস: Pending</div>
-        <h3>আপনার অর্ডারটি Pending অবস্থায় আছে</h3>
-        <p>পেমেন্ট যাচাই করা হচ্ছে। অ্যাডমিন Approve করলেই নিচে PDF ডাউনলোড বাটন চলে আসবে। পেজ রিলোড দিলেও আপনি এই অবস্থাতেই থাকবেন।</p>
-        <div id="pendingOrderInfo" class="pending-meta"></div>
-      </div>
-
-      <!-- Declined Status -->
-      <div id="declinedBox" class="status-box">
-        <h3>❌ অর্ডারটি Decline করা হয়েছে</h3>
-        <p>আপনার দেওয়া পেমেন্ট তথ্য বা TrxID যাচাই করা যায়নি। সঠিক তথ্য দিয়ে আবার চেষ্টা করুন।</p>
-        <button type="button" class="retry-btn" onclick="resetOrder()">আবার ফর্ম পূরণ করুন</button>
-      </div>
-
-      <!-- Approved & Download -->
-      <div id="successBox" class="status-box">
-        <h3>✅ অভিনন্দন! আপনার অর্ডার Approve হয়েছে।</h3>
-        <p>নিচের বাটনে ক্লিক করে এখনই আপনার PDF গাইডটি ডাউনলোড করে নিন। পেজ রিলোড দিলেও এই বাটনটি এখানেই থাকবে।</p>
-        <a id="pdfDownloadLink" href="#" target="_blank" rel="noopener noreferrer" class="download-btn">📥 PDF ডাউনলোড করুন</a>
-      </div>
-    </section>
-
-    <footer>
-      © 2026 T@LHA IT Park • সর্বস্বত্ব সংরক্ষিত
-    </footer>
+      <div id="status" aria-live="polite"></div>
+      <p class="small">পেমেন্ট যাচাইয়ের পর অর্ডার অনুমোদিত হলে PDF ডাউনলোড করতে পারবেন।</p>
+    </div>
   </div>
 
-  <script>
-    // ==========================================================================
-    // Configuration & State
-    // ==========================================================================
-    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwwnH_eGjw_k0HpDWmPjmMgPW1q79auVibO21hrr9VIzEU5SFglQvmjmkKCR6kdcc_U/exec";
-    const PDF_DRIVE_LINK = "https://drive.google.com/file/d/1xP9uhJ05niCmUoci0tMVk0UtJNMLL2bR/view?usp=drivesdk";
-    const PDF_PRICE = "৯৯";
-    const STORAGE_KEY = "talha_english_vocab_order_v4";
+<script>
+/*
+  তোমার প্রকাশিত Google Apps Script Web App URL এখানে দেওয়া আছে।
+  নতুন deployment করলে URL বদলালে এখানে নতুন URL বসাবে।
+*/
+const API_URL = "https://script.google.com/macros/s/AKfycbyaj1MAE7klVkITDTXkao7qVdoa3cyIy35jeaNOA-qI6FdD2IIvzat8Qu-DBwhOr5LU/exec";
 
-    let statusPollTimer = null;
-    let jsonpCounter = 0;
+let currentOrderId = null;
+let pollTimer = null;
+let pollCount = 0;
 
-    document.getElementById("displayPrice").textContent = PDF_PRICE;
-    document.getElementById("pdfDownloadLink").href = PDF_DRIVE_LINK;
+function openOrder() {
+  document.getElementById("orderModal").classList.add("show");
+}
+function closeOrder() {
+  if (pollTimer) clearInterval(pollTimer);
+  document.getElementById("orderModal").classList.remove("show");
+}
+document.getElementById("orderModal").addEventListener("click", function(e) {
+  if (e.target === this) closeOrder();
+});
 
-    // ==========================================================================
-    // Clipboard & Storage Helpers
-    // ==========================================================================
-    function copyNumber() {
-      const num = document.getElementById("payNumber").textContent;
-      navigator.clipboard.writeText(num)
-        .then(() => {
-          const btn = document.querySelector(".copy-btn");
-          btn.textContent = "কপি হয়েছে ✔";
-          setTimeout(() => {
-            btn.textContent = "নম্বর কপি করুন";
-          }, 2000);
-        })
-        .catch(() => {
-          alert("নম্বর কপি করা যায়নি। নম্বরটি হাতে কপি করুন।");
-        });
-    }
+function makeOrderId() {
+  if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+  return "ORD-" + Date.now() + "-" + Math.random().toString(36).slice(2, 12);
+}
 
-    function getOrder() {
-      try {
-        return JSON.parse(localStorage.getItem(STORAGE_KEY));
-      } catch (e) {
-        return null;
-      }
-    }
+document.getElementById("orderForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
 
-    function setOrder(orderObj) {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(orderObj));
-    }
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const trxId = document.getElementById("trx").value.trim();
+  const status = document.getElementById("status");
+  const button = document.getElementById("submitBtn");
 
-    function resetOrder() {
-      if (statusPollTimer) {
-        clearInterval(statusPollTimer);
-        statusPollTimer = null;
-      }
+  if (!name || !phone || !trxId) {
+    status.textContent = "সবগুলো ঘর পূরণ করুন।";
+    return;
+  }
+  if (!/^[0-9+\-\s]{10,14}$/.test(phone)) {
+    status.textContent = "সঠিক মোবাইল নম্বর লিখুন।";
+    return;
+  }
 
-      localStorage.removeItem(STORAGE_KEY);
-      document.getElementById("pendingBox").style.display = "none";
-      document.getElementById("declinedBox").style.display = "none";
-      document.getElementById("successBox").style.display = "none";
+  button.disabled = true;
+  button.textContent = "অর্ডার পাঠানো হচ্ছে...";
+  status.textContent = "";
 
-      const form = document.getElementById("orderForm");
-      form.reset();
-      form.style.display = "block";
+  currentOrderId = makeOrderId();
 
-      const btn = document.getElementById("submitBtn");
-      btn.disabled = false;
-      btn.textContent = "পেমেন্ট কনফার্ম ও অর্ডার করুন";
-    }
+  const formData = new URLSearchParams({
+    action: "new_order",
+    orderId: currentOrderId,
+    name: name,
+    phone: phone,
+    trxId: trxId
+  });
 
-    // ==========================================================================
-    // UI State Renderer
-    // ==========================================================================
-    function showCurrentState(order) {
-      const form = document.getElementById("orderForm");
-      const pendingBox = document.getElementById("pendingBox");
-      const declinedBox = document.getElementById("declinedBox");
-      const successBox = document.getElementById("successBox");
-
-      if (!order || !order.orderId) {
-        form.style.display = "block";
-        pendingBox.style.display = "none";
-        declinedBox.style.display = "none";
-        successBox.style.display = "none";
-        return;
-      }
-
-      form.style.display = "none";
-
-      if (order.status === "approved") {
-        pendingBox.style.display = "none";
-        declinedBox.style.display = "none";
-        successBox.style.display = "block";
-        if (statusPollTimer) clearInterval(statusPollTimer);
-      } else if (order.status === "declined") {
-        pendingBox.style.display = "none";
-        successBox.style.display = "none";
-        declinedBox.style.display = "block";
-        if (statusPollTimer) clearInterval(statusPollTimer);
-      } else {
-        successBox.style.display = "none";
-        declinedBox.style.display = "none";
-        pendingBox.style.display = "block";
-        document.getElementById("pendingOrderInfo").textContent =
-          "অর্ডার ID: " + order.orderId + " | TrxID: " + order.trxId;
-      }
-    }
-
-    // ==========================================================================
-    // Apps Script Communication (JSONP Status + Hidden Form POST)
-    // ==========================================================================
-    function makeOrderId() {
-      return "ORD" + Date.now().toString().slice(-8) + Math.floor(100 + Math.random() * 900);
-    }
-
-    function checkOrderStatus() {
-      const order = getOrder();
-      if (!order || !order.orderId || !["pending", "approved", "declined"].includes(order.status)) {
-        return;
-      }
-
-      const callbackName = "__talhaOrderStatus" + (++jsonpCounter);
-      const script = document.createElement("script");
-
-      window[callbackName] = function (result) {
-        try {
-          if (
-            result &&
-            result.orderId === order.orderId &&
-            ["pending", "approved", "declined"].includes(result.status)
-          ) {
-            const latest = Object.assign({}, order, result);
-            setOrder(latest);
-            showCurrentState(latest);
-          }
-        } finally {
-          delete window[callbackName];
-          if (script.parentNode) script.parentNode.removeChild(script);
-        }
-      };
-
-      script.onerror = function () {
-        delete window[callbackName];
-        if (script.parentNode) script.parentNode.removeChild(script);
-      };
-
-      script.src =
-        APPS_SCRIPT_URL +
-        "?action=status&orderId=" +
-        encodeURIComponent(order.orderId) +
-        "&callback=" +
-        callbackName +
-        "&_=" +
-        Date.now();
-
-      document.body.appendChild(script);
-    }
-
-    function startStatusPolling() {
-      if (statusPollTimer) clearInterval(statusPollTimer);
-      checkOrderStatus();
-      statusPollTimer = setInterval(checkOrderStatus, 5000);
-    }
-
-    function sendOrderToAppsScript(data) {
-      let iframe = document.getElementById("appsScriptPostFrame");
-      if (!iframe) {
-        iframe = document.createElement("iframe");
-        iframe.name = "appsScriptPostFrame";
-        iframe.id = "appsScriptPostFrame";
-        iframe.style.display = "none";
-        document.body.appendChild(iframe);
-      }
-
-      const postForm = document.createElement("form");
-      postForm.method = "POST";
-      postForm.action = APPS_SCRIPT_URL;
-      postForm.target = "appsScriptPostFrame";
-      postForm.style.display = "none";
-
-      Object.keys(data).forEach((key) => {
-        const input = document.createElement("input");
-        input.type = "hidden";
-        input.name = key;
-        input.value = data[key];
-        postForm.appendChild(input);
-      });
-
-      document.body.appendChild(postForm);
-      postForm.submit();
-      postForm.remove();
-    }
-
-    // ==========================================================================
-    // Event Listeners
-    // ==========================================================================
-    document.getElementById("orderForm").addEventListener("submit", function (e) {
-      e.preventDefault();
-
-      if (!APPS_SCRIPT_URL.startsWith("https://script.google.com/")) {
-        alert("প্রথমে HTML কোডে Apps Script Web App URL বসাতে হবে।");
-        return;
-      }
-
-      const btn = document.getElementById("submitBtn");
-      btn.disabled = true;
-      btn.textContent = "অর্ডার পাঠানো হচ্ছে...";
-
-      const order = {
-        action: "create",
-        orderId: makeOrderId(),
-        name: document.getElementById("buyerName").value.trim(),
-        phone: document.getElementById("buyerPhone").value.trim(),
-        method: document.getElementById("payMethod").value,
-        sender: document.getElementById("senderNumber").value.trim(),
-        trxId: document.getElementById("trxId").value.trim(),
-        status: "pending"
-      };
-
-      setOrder(order);
-      showCurrentState(order);
-
-      try {
-        sendOrderToAppsScript(order);
-        startStatusPolling();
-      } catch (err) {
-        alert("অর্ডার পাঠানো যায়নি। ইন্টারনেট সংযোগ ও Apps Script URL পরীক্ষা করুন।");
-        resetOrder();
-      }
+  try {
+    /*
+      URL-encoded no-cors request: Google Apps Script-এর cross-origin
+      preflight এড়ায়। সফলতার নিশ্চয়তা polling-এ সার্ভার থেকে যাচাই হবে।
+    */
+    await fetch(API_URL, {
+      method: "POST",
+      mode: "no-cors",
+      body: formData
     });
 
-    window.addEventListener("DOMContentLoaded", function () {
-      const savedOrder = getOrder();
-      if (savedOrder && savedOrder.orderId) {
-        showCurrentState(savedOrder);
-        if (savedOrder.status === "pending") {
-          startStatusPolling();
-        }
-      }
-    });
-  </script>
+    document.getElementById("orderForm").style.display = "none";
+    status.textContent = "আপনার অর্ডার জমা দেওয়ার অনুরোধ পাঠানো হয়েছে। Telegram-এ যাচাইয়ের অপেক্ষায় থাকুন।";
+
+    pollCount = 0;
+    pollTimer = setInterval(checkOrderStatus, 5000);
+    checkOrderStatus();
+
+  } catch (err) {
+    button.disabled = false;
+    button.textContent = "আবার চেষ্টা করুন";
+    status.textContent = "সংযোগে সমস্যা হয়েছে। আবার চেষ্টা করুন।";
+  }
+});
+
+function checkOrderStatus() {
+  if (!currentOrderId) return;
+  pollCount++;
+
+  if (pollCount > 360) {
+    clearInterval(pollTimer);
+    document.getElementById("status").textContent =
+      "যাচাইয়ে বেশি সময় লাগছে। পরে আবার এই অর্ডার পেজ খুলে যোগাযোগ করুন।";
+    return;
+  }
+
+  const callbackName = "talhaStatus_" + Date.now() + "_" + Math.floor(Math.random() * 10000);
+  const script = document.createElement("script");
+
+  window[callbackName] = function(result) {
+    delete window[callbackName];
+    script.remove();
+
+    if (result.status === "APPROVED") {
+      clearInterval(pollTimer);
+      document.getElementById("status").innerHTML =
+        "✅ আপনার অর্ডার অনুমোদিত হয়েছে!<br>" +
+        '<a class="download-btn" href="' + escapeAttribute(result.downloadUrl) +
+        '" target="_blank" rel="noopener noreferrer">PDF ডাউনলোড করুন</a>';
+    } else if (result.status === "REJECTED") {
+      clearInterval(pollTimer);
+      document.getElementById("status").textContent =
+        "দুঃখিত, আপনার অর্ডারটি অনুমোদিত হয়নি। Transaction ID যাচাই করে যোগাযোগ করুন।";
+    } else if (result.status === "NOT_FOUND") {
+      // নতুন অর্ডার Sheet-এ পৌঁছাতে কয়েক সেকেন্ড সময় লাগতে পারে।
+    }
+  };
+
+  script.onerror = function() {
+    delete window[callbackName];
+    script.remove();
+  };
+
+  script.src = API_URL +
+    "?orderId=" + encodeURIComponent(currentOrderId) +
+    "&callback=" + encodeURIComponent(callbackName) +
+    "&_=" + Date.now();
+
+  document.body.appendChild(script);
+}
+
+function escapeAttribute(value) {
+  return String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+</script>
 </body>
 </html>
-```[cite: 1, 2]
+```[cite: 1]
 
-GitHub Pages-এ দিলে এই `index.html` ফাইলটি সরাসরি লাইভ হয়ে যাবে। আপনার প্যাকেজের বাকি ফাইলগুলো (`Code.gs` বা `SETUP.txt`) নিয়েও কোনো কাজ করতে চাইলে জানাতে পারেন[cite: 3]।
+আপনি কি এই কোডে কোনো পরিবর্তন করতে চান নাকি এর সাথে যুক্ত Google Apps Script-এর ব্যাকএন্ড কোডটিও প্রয়োজন?
